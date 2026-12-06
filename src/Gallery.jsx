@@ -13,7 +13,6 @@ const Gallery = () => {
       return result.data;
     },
   });
-  console.log(response);
 
   return <h2>Gallery</h2>;
 };
